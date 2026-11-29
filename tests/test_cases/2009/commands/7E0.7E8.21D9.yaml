@@ -13,9 +13,9 @@ test_cases:
     COROLLA_ATF_T_V_21: 45
   response: 7E80761D90000045500
 - expected_values:
-    COROLLA_ATF_T_V_14: -37.98438
-    COROLLA_ATF_T_V_21: 55
-  response: 7E80761D90204005F00
+    COROLLA_ATF_T_V_14: -39.98438
+    COROLLA_ATF_T_V_21: 76
+  response: 7E80761D90004007440
 - expected_values:
     COROLLA_ATF_T_V_14: -26.75
     COROLLA_ATF_T_V_21: 60
@@ -29,6 +29,6 @@ test_cases:
     COROLLA_ATF_T_V_21: 98
   response: 7E80761D92A00048A20
 - expected_values:
-    COROLLA_ATF_T_V_14: 58
-    COROLLA_ATF_T_V_21: 77
-  response: 7E80761D96200047580
+    COROLLA_ATF_T_V_14: 73
+    COROLLA_ATF_T_V_21: 88
+  response: 7E80761D97100048020
