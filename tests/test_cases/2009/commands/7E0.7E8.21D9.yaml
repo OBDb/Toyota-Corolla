@@ -14,8 +14,8 @@ test_cases:
   response: 7E80761D90000045500
 - expected_values:
     COROLLA_ATF_T_V_14: -39.98438
-    COROLLA_ATF_T_V_21: 76
-  response: 7E80761D90004007440
+    COROLLA_ATF_T_V_21: 54
+  response: 7E80761D90004005E60
 - expected_values:
     COROLLA_ATF_T_V_14: -26.75
     COROLLA_ATF_T_V_21: 23
