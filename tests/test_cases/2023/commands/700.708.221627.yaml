@@ -1,8 +1,8 @@
 command_id: 700.708.221627
 test_cases:
 - expected_values:
-    COROLLA_ATF_T_PAN_V3: 14.375
-  response: '708056216273660'
+    COROLLA_ATF_T_PAN_V3: 11.25
+  response: '708056216273340'
 - expected_values:
     COROLLA_ATF_T_PAN_V3: 21.875
   response: 708056216273DE0
