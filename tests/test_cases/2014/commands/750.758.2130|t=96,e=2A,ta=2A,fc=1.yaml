@@ -10,10 +10,10 @@ test_cases:
     7582A10076130000000
     7582A21000000000000
 - expected_values:
-    COROLLA_TIRE_P_RR: 1.84483
+    COROLLA_TIRE_P_RR: 1.7931
   response: |-
     7582A10076130000000
-    7582A21880000000000
+    7582A21850000000000
 - expected_values:
     COROLLA_TIRE_P_RR: 1.96552
   response: |-
