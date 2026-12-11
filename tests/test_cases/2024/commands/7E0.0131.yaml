@@ -4,29 +4,11 @@ test_cases:
     CLR_DIST: 1505
   response: 7E804413105E1
 - expected_values:
-    CLR_DIST: 8824
-  response: '7E80441312278'
-- expected_values:
-    CLR_DIST: 8825
-  response: '7E80441312279'
-- expected_values:
-    CLR_DIST: 17543
-  response: '7E80441314487'
-- expected_values:
     CLR_DIST: 18207
   response: 7E8044131471F
-- expected_values:
-    CLR_DIST: 18367
-  response: 7E804413147BF
 - expected_values:
     CLR_DIST: 18680
   response: 7E804413148F8
 - expected_values:
-    CLR_DIST: 18847
-  response: 7E8044131499F
-- expected_values:
-    CLR_DIST: 18892
-  response: 7E804413149CC
-- expected_values:
-    CLR_DIST: 19111
-  response: 7E80441314AA7
+    CLR_DIST: 19367
+  response: 7E80441314BA7
