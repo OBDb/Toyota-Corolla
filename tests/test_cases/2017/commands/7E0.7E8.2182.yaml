@@ -7,6 +7,12 @@ test_cases:
     7E81008618233E08341
     7E82108390000000000
 - expected_values:
+    COROLLA_ATF_PAN_T: 20
+    COROLLA_ATF_TQC_T: 89.63281
+  response: |-
+    7E8100861823C0081A2
+    7E82108160000000000
+- expected_values:
     COROLLA_ATF_PAN_T: 23.125
     COROLLA_ATF_TQC_T: 89.14453
   response: |-
@@ -24,12 +30,6 @@ test_cases:
   response: |-
     7E8100861824060830B
     7E82108000000000000
-- expected_values:
-    COROLLA_ATF_PAN_T: 25
-    COROLLA_ATF_TQC_T: 89.75781
-  response: |-
-    7E810086182410081C2
-    7E821082E0000000000
 - expected_values:
     COROLLA_ATF_PAN_T: 26.875
     COROLLA_ATF_TQC_T: 90.99609
