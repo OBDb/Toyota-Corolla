@@ -1,0 +1,11 @@
+command_id: 700.708.22108A
+test_cases:
+- expected_values:
+    COROLLA_VVT_IE_DUTY_RATIO_BANK_1: 13.54849
+  response: 7080562108A88B4
+- expected_values:
+    COROLLA_VVT_IE_DUTY_RATIO_BANK_1: 15.37301
+  response: 7080562108A89DF
+- expected_values:
+    COROLLA_VVT_IE_DUTY_RATIO_BANK_1: 17.31958
+  response: 7080562108A8B1E

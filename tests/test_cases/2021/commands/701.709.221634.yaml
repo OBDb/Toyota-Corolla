@@ -1,0 +1,12 @@
+command_id: 701.709.221634
+test_cases:
+- expected_values:
+    COROLLA_SYNCHRONIZE_STROKE: 10.91423
+  response: |-
+    70910086216340AEA2C
+    70921F0010000000000
+- expected_values:
+    COROLLA_SYNCHRONIZE_STROKE: 10.91814
+  response: |-
+    70910086216340AEB2C
+    70921E0010000000000

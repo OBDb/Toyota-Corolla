@@ -1,0 +1,11 @@
+command_id: 700.708.222827
+test_cases:
+- expected_values:
+    COROLLA_ELECTRIC_WATER_PUMP: 3080
+  response: 708046228274D
+- expected_values:
+    COROLLA_ELECTRIC_WATER_PUMP: 3320
+  response: '7080462282753'
+- expected_values:
+    COROLLA_ELECTRIC_WATER_PUMP: 3600
+  response: 708046228275A

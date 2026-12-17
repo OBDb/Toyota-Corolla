@@ -1,0 +1,11 @@
+command_id: 700.708.221018
+test_cases:
+- expected_values:
+    COROLLA_INJECTOR_PORT: 3.244
+  response: 708056210180CAC
+- expected_values:
+    COROLLA_INJECTOR_PORT: 3.344
+  response: 708056210180D10
+- expected_values:
+    COROLLA_INJECTOR_PORT: 3.364
+  response: 708056210180D24

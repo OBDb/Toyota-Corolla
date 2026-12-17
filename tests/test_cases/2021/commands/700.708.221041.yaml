@@ -1,0 +1,6 @@
+command_id: 700.708.221041
+test_cases:
+- expected_values:
+    COROLLA_ECT_IGN: 45
+    COROLLA_ECT_INIT: 45.625
+  response: '708056210418889'

@@ -1,0 +1,8 @@
+command_id: 701.709.221618
+test_cases:
+- expected_values:
+    COROLLA_NO_SPD: 0
+  response: '709056216180000'
+- expected_values:
+    COROLLA_NO_SPD: 527
+  response: 70905621618020F

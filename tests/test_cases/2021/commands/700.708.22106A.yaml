@@ -1,0 +1,11 @@
+command_id: 700.708.22106A
+test_cases:
+- expected_values:
+    COROLLA_FUEL_PUMP_DUTY_RATIO: 207.07317
+  response: 7080562106A0D44
+- expected_values:
+    COROLLA_FUEL_PUMP_DUTY_RATIO: 207.7439
+  response: 7080562106A0D4F
+- expected_values:
+    COROLLA_FUEL_PUMP_DUTY_RATIO: 209.32927
+  response: 7080562106A0D69
