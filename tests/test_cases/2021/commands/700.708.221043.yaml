@@ -1,0 +1,14 @@
+command_id: 700.708.221043
+test_cases:
+- expected_values:
+    COROLLA_EWP_RPM: 850
+    COROLLA_EWP_TARGET_VSS: 875
+  response: '708056210432322'
+- expected_values:
+    COROLLA_EWP_RPM: 3400
+    COROLLA_EWP_TARGET_VSS: 3375
+  response: '708056210438788'
+- expected_values:
+    COROLLA_EWP_RPM: 3600
+    COROLLA_EWP_TARGET_VSS: 3600
+  response: '708056210439090'

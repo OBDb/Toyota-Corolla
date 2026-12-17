@@ -1,0 +1,17 @@
+command_id: 700.708.2210A5
+test_cases:
+- expected_values:
+    COROLLA_MISFIRE_CNT: 0
+  response: |-
+    70810086210A5000016
+    7082100DA0000000000
+- expected_values:
+    COROLLA_MISFIRE_CNT: 0
+  response: |-
+    70810086210A500002E
+    7082100C20000000000
+- expected_values:
+    COROLLA_MISFIRE_CNT: 0
+  response: |-
+    70810086210A500010B
+    7082100D60000000000

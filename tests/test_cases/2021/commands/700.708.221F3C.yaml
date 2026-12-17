@@ -1,0 +1,11 @@
+command_id: 700.708.221F3C
+test_cases:
+- expected_values:
+    COROLLA_CAT_T_11: 346.4
+  response: 70805621F3C0F18
+- expected_values:
+    COROLLA_CAT_T_11: 395.1
+  response: 70805621F3C10FF
+- expected_values:
+    COROLLA_CAT_T_11: 452.9
+  response: 70805621F3C1341

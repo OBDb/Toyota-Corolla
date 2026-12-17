@@ -1,0 +1,11 @@
+command_id: 700.708.222848
+test_cases:
+- expected_values:
+    COROLLA_EOP_CONTROL_VALVE: 589.52297
+  response: 708056228481E2F
+- expected_values:
+    COROLLA_EOP_CONTROL_VALVE: 694.1982
+  response: 70805622848238B
+- expected_values:
+    COROLLA_EOP_CONTROL_VALVE: 703.58235
+  response: '708056228482406'

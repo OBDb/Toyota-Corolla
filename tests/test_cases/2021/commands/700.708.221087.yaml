@@ -1,0 +1,11 @@
+command_id: 700.708.221087
+test_cases:
+- expected_values:
+    COROLLA_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 25.02577
+  response: 708056210870A03
+- expected_values:
+    COROLLA_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 25.0453
+  response: 708056210870A05
+- expected_values:
+    COROLLA_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 25.182
+  response: 708056210870A13

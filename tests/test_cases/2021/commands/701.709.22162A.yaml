@@ -1,0 +1,8 @@
+command_id: 701.709.22162A
+test_cases:
+- expected_values:
+    COROLLA_CVT_CLAMP_P: 0.53628
+  response: 7090562162A8113
+- expected_values:
+    COROLLA_CVT_CLAMP_P: 0.74136
+  response: 7090562162A817C
