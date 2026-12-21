@@ -19,6 +19,24 @@ test_cases:
     COROLLA_YAW_RATE: 0
   response: 7B8076147000080802C
 - expected_values:
+    COROLLA_LAT_G: 0.02
+    COROLLA_LNG_G: -0.02
+    COROLLA_STEER_ANGLE: 1
+    COROLLA_YAW_RATE: 0
+  response: 7B807614701FF80800A
+- expected_values:
+    COROLLA_LAT_G: 0.06
+    COROLLA_LNG_G: -0.2
+    COROLLA_STEER_ANGLE: 15.5
+    COROLLA_YAW_RATE: 1
+  response: 7B807614703F681809B
+- expected_values:
+    COROLLA_LAT_G: -0.18
+    COROLLA_LNG_G: 0.06
+    COROLLA_STEER_ANGLE: -299
+    COROLLA_YAW_RATE: -24
+  response: 7B8076147F703687452
+- expected_values:
     COROLLA_LAT_G: -0.02
     COROLLA_LNG_G: 0
     COROLLA_STEER_ANGLE: -367.6
