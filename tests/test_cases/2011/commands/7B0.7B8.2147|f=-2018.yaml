@@ -3,15 +3,15 @@ test_cases:
 - expected_values:
     COROLLA_LAT_G: 0
     COROLLA_LNG_G: 0
+    COROLLA_STEER_ANGLE: 0
+    COROLLA_YAW_RATE: 0
+  response: 7B80761470000808000
+- expected_values:
+    COROLLA_LAT_G: 0
+    COROLLA_LNG_G: 0
     COROLLA_STEER_ANGLE: 1.9
     COROLLA_YAW_RATE: 0
   response: 7B80761470000808013
-- expected_values:
-    COROLLA_LAT_G: 0
-    COROLLA_LNG_G: 0.02
-    COROLLA_STEER_ANGLE: 0
-    COROLLA_YAW_RATE: 0
-  response: 7B80761470001808000
 - expected_values:
     COROLLA_LAT_G: 0
     COROLLA_LNG_G: -0.16
@@ -30,6 +30,12 @@ test_cases:
     COROLLA_STEER_ANGLE: 522.7
     COROLLA_YAW_RATE: 27
   response: 7B80761470FF29B946B
+- expected_values:
+    COROLLA_LAT_G: -0.18
+    COROLLA_LNG_G: -0.06
+    COROLLA_STEER_ANGLE: -189.3
+    COROLLA_YAW_RATE: -19
+  response: 7B8076147F7FD6D789B
 - expected_values:
     COROLLA_LAT_G: -0.06
     COROLLA_LNG_G: -0.08
