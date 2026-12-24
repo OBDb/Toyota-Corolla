@@ -1,0 +1,5 @@
+command_id: 7D2.7DA.2210A4
+test_cases:
+- expected_values:
+    COROLLA_GEN_INVERTER_T: 26
+  response: 7DA066210A4423B46

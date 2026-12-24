@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     COROLLA_12V_V: 13.44723
   response: 708056210022B08
+- expected_values:
+    COROLLA_12V_V: 14.22848
+  response: 708056210022D88
+- expected_values:
+    COROLLA_12V_V: 14.24313
+  response: 708056210022D94

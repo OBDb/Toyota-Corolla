@@ -1,0 +1,10 @@
+command_id: 7B0.7B8.2105
+test_cases:
+- expected_values:
+    COROLLA_DECEL: 0.21388
+    COROLLA_DECEL_2: 0.07129
+  response: 7B8056105818023
+- expected_values:
+    COROLLA_DECEL: 0.49906
+    COROLLA_DECEL_2: -0.21388
+  response: 7B8056105837E4A

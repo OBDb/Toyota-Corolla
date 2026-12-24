@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COROLLA_DIST_SINCE_BAT_DISC: 14164
   response: 7080562106C3754
+- expected_values:
+    COROLLA_DIST_SINCE_BAT_DISC: 65535
+  response: 7080562106CFFFF

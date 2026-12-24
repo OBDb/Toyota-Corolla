@@ -7,5 +7,8 @@ test_cases:
     COROLLA_ECT: 67.1
   response: 7CC036126BC
 - expected_values:
+    COROLLA_ECT: 72.35
+  response: 7CC036126CB
+- expected_values:
     COROLLA_ECT: 90.55
   response: 7CC036126FF

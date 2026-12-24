@@ -1,0 +1,38 @@
+command_id: 7D2.7DA.221F9A
+test_cases:
+- expected_values:
+    COROLLA_HVBAT_C: 58.7
+    COROLLA_HVBAT_V: 203
+  response: |-
+    7DA1009621F9A0E0032
+    7DA21C0024B00000000
+- expected_values:
+    COROLLA_HVBAT_C: -6.7
+    COROLLA_HVBAT_V: 221
+  response: |-
+    7DA1009621F9A0E0037
+    7DA2140FFBD00000000
+- expected_values:
+    COROLLA_HVBAT_C: 26.5
+    COROLLA_HVBAT_V: 225
+  response: |-
+    7DA1009621F9A0E0038
+    7DA2140010900000000
+- expected_values:
+    COROLLA_HVBAT_C: 7.9
+    COROLLA_HVBAT_V: 228
+  response: |-
+    7DA1009621F9A0E0039
+    7DA2100004F00000000
+- expected_values:
+    COROLLA_HVBAT_C: 47.5
+    COROLLA_HVBAT_V: 228
+  response: |-
+    7DA1009621F9A0E0039
+    7DA210001DB00000000
+- expected_values:
+    COROLLA_HVBAT_C: -6.2
+    COROLLA_HVBAT_V: 230
+  response: |-
+    7DA1009621F9A0E0039
+    7DA2180FFC200000000
