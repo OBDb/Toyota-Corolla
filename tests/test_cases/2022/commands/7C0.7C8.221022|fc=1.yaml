@@ -4,6 +4,9 @@ test_cases:
     COROLLA_FLV: 6.36
   response: 7C805621022027C
 - expected_values:
+    COROLLA_FLV: 7.71
+  response: 7C8056210220303
+- expected_values:
     COROLLA_FLV: 31.73
   response: 7C8056210220C65
 - expected_values:

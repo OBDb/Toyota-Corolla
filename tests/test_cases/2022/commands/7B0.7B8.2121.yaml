@@ -1,8 +1,14 @@
 command_id: 7B0.7B8.2121
 test_cases:
 - expected_values:
+    COROLLA_VEHICLE_SPEED_7B0: 5.12
+  response: 7B803612104
+- expected_values:
     COROLLA_VEHICLE_SPEED_7B0: 26.88
   response: 7B803612115
+- expected_values:
+    COROLLA_VEHICLE_SPEED_7B0: 33.28
+  response: 7B80361211A
 - expected_values:
     COROLLA_VEHICLE_SPEED_7B0: 70.4
   response: 7B803612137

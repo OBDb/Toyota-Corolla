@@ -1,5 +1,11 @@
 command_id: 7D2.7DA.221039
 test_cases:
 - expected_values:
+    COROLLA_FRONT_REAR_MOTOR_TQ: -29.446
+  response: 7DA0762103920000CFA
+- expected_values:
+    COROLLA_FRONT_REAR_MOTOR_TQ: -29.43
+  response: 7DA0762103920000D0A
+- expected_values:
     COROLLA_FRONT_REAR_MOTOR_TQ: -29.276
   response: 7DA0762103921480DA4

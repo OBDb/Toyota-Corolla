@@ -1,5 +1,11 @@
 command_id: 7D2.7DA.221040
 test_cases:
 - expected_values:
+    COROLLA_TRANSAXLE_OIL_T: 34
+  response: 7DA06621040BE204A
+- expected_values:
+    COROLLA_TRANSAXLE_OIL_T: 31
+  response: 7DA06621040C1F047
+- expected_values:
     COROLLA_TRANSAXLE_OIL_T: 18
   response: 7DA06621040CF503A

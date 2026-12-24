@@ -1,6 +1,18 @@
 command_id: 7D2.7DA.2210A1
 test_cases:
 - expected_values:
+    COROLLA_RPM: -19
+    COROLLA_TQ: -2.125
+  response: |-
+    7DA100C6210A17FED7F
+    7DA21F702007FEF0400
+- expected_values:
+    COROLLA_RPM: 1484
+    COROLLA_TQ: 46.125
+  response: |-
+    7DA100C6210A185CC81
+    7DA2185020081710400
+- expected_values:
     COROLLA_RPM: 6411
     COROLLA_TQ: 5.5
   response: |-

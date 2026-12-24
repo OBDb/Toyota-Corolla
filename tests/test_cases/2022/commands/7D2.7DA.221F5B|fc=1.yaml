@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COROLLA_SOC: 50.19608
   response: 7DA04621F5B80
+- expected_values:
+    COROLLA_SOC: 50.98039
+  response: 7DA04621F5B82
