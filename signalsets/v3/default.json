@@ -74,7 +74,7 @@
   "signals": [
     {"id": "COROLLA_EXHAUST_VVT_OCV_CONTROL_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 400, "mul": 400, "div": 65535, "unit": "percent" }, "name": "Exhaust VVT oil control valve control duty"}
   ]},
-{ "hdr": "700", "rax": "708", "cmd": {"22": "106A"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2025], "from": 2027 },
+{ "hdr": "700", "rax": "708", "cmd": {"22": "106A"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2027 },
   "signals": [
     {"id": "COROLLA_FUEL_PUMP_DUTY_RATIO", "path": "Fuel", "fmt": { "len": 16, "max": 3996, "mul": 0.0609756098, "unit": "kilopascal" }, "name": "Fuel pump duty ratio"}
   ]},
@@ -357,7 +357,7 @@
   "signals": [
     {"id": "COROLLA_EOT_V2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature, variation 2", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "700", "rax": "708", "cmd": {"22": "1F6D"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2025], "from": 2027 },
+{ "hdr": "700", "rax": "708", "cmd": {"22": "1F6D"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2027 },
   "signals": [
     {"id": "COROLLA_HFP_TARGET",        "path": "Fuel", "fmt": {"bix": 8,  "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "High fuel pressure, target"},
     {"id": "COROLLA_HFP_ACTUAL",        "path": "Fuel", "fmt": {"bix": 24, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "High fuel pressure, actual"},
@@ -646,7 +646,7 @@
     {"id": "COROLLA_TIRE_P_RR",    "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 3.896, "div": 58, "add": -0.5, "nullmin": 0, "nullmax": 3.896, "unit": "bars" }, "name": "Rear right tire pressure",  "suggestedMetric": "rearRightTirePressure"},
     {"id": "COROLLA_TIRE_P_SPARE", "path": "Tires", "fmt": {"bix": 32, "len": 8, "max": 3.896, "div": 58, "add": -0.5, "nullmin": 0, "nullmax": 3.896, "unit": "bars" }, "name": "Spare tire pressure"}
   ]},
-{ "hdr": "750", "rax": "758", "eax": "2A", "tst": "2A", "tmo": "96", "fcm1": true, "cmd": {"22": "1004"}, "freq": 5, "dbgfilter": { "to": 2022, "years": [2025], "from": 2027 },
+{ "hdr": "750", "rax": "758", "eax": "2A", "tst": "2A", "tmo": "96", "fcm1": true, "cmd": {"22": "1004"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2027 },
   "signals": [
     {"id": "COROLLA_TT_FL",    "path": "Tires", "fmt": {           "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Tire sensor 1 temperature"},
     {"id": "COROLLA_TT_FR",    "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Tire sensor 2 temperature"},
@@ -654,7 +654,7 @@
     {"id": "COROLLA_TT_RR",    "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Tire sensor 4 temperature"},
     {"id": "COROLLA_TT_SPARE", "path": "Tires", "fmt": {"bix": 32, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Spare tire temperature"}
   ]},
-{ "hdr": "750", "rax": "758", "eax": "2A", "tst": "2A", "tmo": "96", "fcm1": true, "cmd": {"22": "1005"}, "freq": 5, "dbgfilter": { "to": 2022, "years": [2025], "from": 2027 },
+{ "hdr": "750", "rax": "758", "eax": "2A", "tst": "2A", "tmo": "96", "fcm1": true, "cmd": {"22": "1005"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2027 },
   "signals": [
     {"id": "COROLLA_TP_FL",    "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 3.8965, "div": 58, "add": -0.5, "unit": "bars" }, "name": "Tire sensor 1 pressure"},
     {"id": "COROLLA_TP_FR",    "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 3.8965, "div": 58, "add": -0.5, "unit": "bars" }, "name": "Tire sensor 2 pressure"},
@@ -662,7 +662,7 @@
     {"id": "COROLLA_TP_RR",    "path": "Tires", "fmt": {"bix": 56, "len": 8, "max": 3.8965, "div": 58, "add": -0.5, "unit": "bars" }, "name": "Tire sensor 4 pressure"},
     {"id": "COROLLA_TP_SPARE", "path": "Tires", "fmt": {"bix": 72, "len": 8, "max": 3.8965, "div": 58, "add": -0.5, "unit": "bars" }, "name": "Spare tire pressure"}
   ]},
-{ "hdr": "750", "rax": "758", "eax": "2A", "tst": "2A", "fcm1": true, "cmd": {"22": "2021"}, "freq": 86400, "dbgfilter": { "to": 2022, "years": [2025], "from": 2027 },
+{ "hdr": "750", "rax": "758", "eax": "2A", "tst": "2A", "fcm1": true, "cmd": {"22": "2021"}, "freq": 86400, "dbgfilter": { "to": 2022, "from": 2027 },
   "signals": [
     {"id": "COROLLA_TID_1", "path": "Tires", "name": "Tire 1 position", "fmt": {"len": 8, "map": {
           "1": { "description": "Front left",  "value": "FL" },
@@ -870,7 +870,7 @@
   "signals": [
     {"id": "COROLLA_COUPLING_TEMP", "path": "Drivetrain", "fmt": { "len": 16, "max": 100, "div": 128, "unit": "celsius" }, "name": "Coupling temperature"}
   ]},
-{ "hdr": "7B3", "rax": "7BB", "cmd": {"22": "1004"}, "freq": 0.25, "filter": { "to": 2019, "from": 2023 }, "dbgfilter": { "years": [2025], "from": 2027 },
+{ "hdr": "7B3", "rax": "7BB", "cmd": {"22": "1004"}, "freq": 0.25, "filter": { "to": 2019, "from": 2023 }, "dbgfilter": { "from": 2027 },
   "signals": [
     {"id": "COROLLA_STEERING_ANGLE", "path": "Control", "fmt": { "len": 16, "max": 410, "min": -410, "mul": 1.5, "sign": true, "unit": "degrees" }, "name": "Steering angle"}
   ]},
