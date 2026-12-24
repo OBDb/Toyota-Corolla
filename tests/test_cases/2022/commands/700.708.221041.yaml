@@ -1,6 +1,10 @@
 command_id: 700.708.221041
 test_cases:
 - expected_values:
+    COROLLA_ECT_IGN: 18.125
+    COROLLA_ECT_INIT: 70
+  response: 708056210415DB0
+- expected_values:
     COROLLA_ECT_IGN: 90
     COROLLA_ECT_INIT: 90
   response: 70805621041D0D0

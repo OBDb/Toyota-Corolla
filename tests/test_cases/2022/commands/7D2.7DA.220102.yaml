@@ -1,0 +1,7 @@
+command_id: 7D2.7DA.220102
+test_cases:
+- expected_values:
+    COROLLA_KEY_CYCLE: 16405
+  response: |-
+    7DA100A620102401500
+    7DA210FC86601000000

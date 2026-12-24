@@ -1,0 +1,9 @@
+command_id: 7D2.7DA.221814
+test_cases:
+- expected_values:
+    COROLLA_HYBRID_BAT_T_1: 65.53106
+    COROLLA_HYBRID_BAT_T_2: 69.8
+    COROLLA_HYBRID_BAT_T_3: 66.09015
+  response: |-
+    7DA1009621814450C47
+    7DA216B455C00000000

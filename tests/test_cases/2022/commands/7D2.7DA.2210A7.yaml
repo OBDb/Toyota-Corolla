@@ -1,0 +1,6 @@
+command_id: 7D2.7DA.2210A7
+test_cases:
+- expected_values:
+    COROLLA_BOOSTING_CONV_T_HI: 30
+    COROLLA_BOOSTING_CONV_T_LO: 23
+  response: 7DA076210A7463F3A5B
