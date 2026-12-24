@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COROLLA_COMP_TGT_SPD: 0
   response: 7CC04614A0000
+- expected_values:
+    COROLLA_COMP_TGT_SPD: 2737
+  response: 7CC04614A0AB1

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COROLLA_12V_T: 13.9
   response: 7DA056215F8021B
+- expected_values:
+    COROLLA_12V_T: 16.9
+  response: 7DA056215F80239

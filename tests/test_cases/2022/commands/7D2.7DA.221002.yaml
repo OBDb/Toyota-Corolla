@@ -1,5 +1,11 @@
 command_id: 7D2.7DA.221002
 test_cases:
 - expected_values:
+    COROLLA_AUX_BAT_V: 14.18616
+  response: 7DA056210022D6C
+- expected_values:
     COROLLA_AUX_BAT_V: 14.23496
   response: 7DA056210022D94
+- expected_values:
+    COROLLA_AUX_BAT_V: 14.26424
+  response: 7DA056210022DAC

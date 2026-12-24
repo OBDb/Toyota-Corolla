@@ -5,3 +5,13 @@ test_cases:
   response: |-
     7DA100A620102401500
     7DA210FC86601000000
+- expected_values:
+    COROLLA_KEY_CYCLE: 16406
+  response: |-
+    7DA100A620102401600
+    7DA2102136401000000
+- expected_values:
+    COROLLA_KEY_CYCLE: 16406
+  response: |-
+    7DA100A620102401600
+    7DA2106176801000000

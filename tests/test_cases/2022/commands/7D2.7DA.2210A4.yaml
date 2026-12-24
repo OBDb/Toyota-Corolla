@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     COROLLA_GEN_INVERTER_T: 26
   response: 7DA066210A4423B46
+- expected_values:
+    COROLLA_GEN_INVERTER_T: 26
+  response: 7DA066210A4424B4C
+- expected_values:
+    COROLLA_GEN_INVERTER_T: 30
+  response: 7DA066210A4464B4C
