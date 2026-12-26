@@ -1,6 +1,12 @@
 command_id: 750.758.2116|t=96,e=2A,ta=2A,fc=1
 test_cases:
 - expected_values:
+    COROLLA_TIRE_T_FL: 20
+    COROLLA_TIRE_T_FR: 19
+    COROLLA_TIRE_T_RL: 18
+    COROLLA_TIRE_T_RR: 19
+  response: "758 2A 10 07 61 16 3C 3B 3A \n758 2A 21 3B 00 00 00 00 00 "
+- expected_values:
     COROLLA_TIRE_T_FL: null
     COROLLA_TIRE_T_FR: null
     COROLLA_TIRE_T_RL: null
