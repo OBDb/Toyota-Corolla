@@ -1,6 +1,10 @@
 command_id: 7D2.7DA.221802
 test_cases:
 - expected_values:
+    COROLLA_AUXILIARY_BAT: -12481.69871
+    COROLLA_HYBRID_BAT_1_FAN: 95
+  response: '7DA 07 62 18 02 5F 05 BE 02 '
+- expected_values:
     COROLLA_AUXILIARY_BAT: -12500
     COROLLA_HYBRID_BAT_1_FAN: 0
   response: 7DA0762180200000000

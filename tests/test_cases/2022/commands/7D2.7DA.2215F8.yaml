@@ -1,6 +1,9 @@
 command_id: 7D2.7DA.2215F8
 test_cases:
 - expected_values:
+    COROLLA_12V_T: 20.9
+  response: '7DA 05 62 15 F8 02 61 '
+- expected_values:
     COROLLA_12V_T: 13.9
   response: 7DA056215F8021B
 - expected_values:
