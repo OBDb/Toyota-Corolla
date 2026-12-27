@@ -1213,7 +1213,7 @@
     {"id": "COROLLA_TIME_AFTER_DTC_CLEARED_V3",   "path": "Engine",   "fmt": {"bix": 192, "len": 16, "max": 65535,                                                    "unit": "minutes"           }, "name": "Time after DTC cleared"},
     {"id": "COROLLA_BATTERY_VOLTAGE_7E0_V3",      "path": "Battery",  "fmt": {"bix": 208, "len": 16, "max": 65.535,                                                   "unit": "volts"             }, "name": "Battery voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "from": 2010, "to": 2019 }, "dbgfilter": { "years": [2013, 2015, 2018] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "from": 2010, "to": 2019 }, "dbgfilter": { "to": 2010, "years": [2013, 2015], "from": 2018 },
   "signals": [
     {"id": "COROLLA_CALCULATED_LOAD_7E0_V2",      "path": "Engine",   "fmt": {            "len": 8,  "max": 100,                  "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Calculated load_7e0"},
     {"id": "COROLLA_VEHICLE_LOAD_V2",             "path": "Engine",   "fmt": {"bix": 8,   "len": 16, "max": 25700,                "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Vehicle load"},
@@ -1234,7 +1234,7 @@
     {"id": "COROLLA_TIME_AFTER_DTC_CLEARED_V2",   "path": "Engine",   "fmt": {"bix": 176, "len": 16, "max": 65535,                                                     "unit": "minutes"           }, "name": "Time after DTC cleared"},
     {"id": "COROLLA_BATTERY_VOLTAGE_7E0_V2",      "path": "Battery",  "fmt": {"bix": 192, "len": 16, "max": 65.535,                           "div": 1000,             "unit": "volts"             }, "name": "Battery voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "years": [2023, 2024], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2020, "years": [2023, 2024], "from": 2026 },
   "signals": [
     {"id": "COROLLA_CALCULATED_LOAD_7E0",      "path": "Engine",   "fmt": {            "len": 8,  "max": 100,                  "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Calculated load_7e0"},
     {"id": "COROLLA_VEHICLE_LOAD",             "path": "Engine",   "fmt": {"bix": 8,   "len": 16, "max": 25700,                "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Vehicle load"},
@@ -1301,7 +1301,7 @@
     {"id": "COROLLA_MILON_RUN_DISTANCE_V2",             "path": "DTCs", "fmt": {"bix": 48, "len": 16, "max": 65535, "unit": "kilometers" }, "name": "MIL ON run distance"},
     {"id": "COROLLA_RUNNING_TIME_FROM_MIL_ON_V2",       "path": "DTCs", "fmt": {"bix": 64, "len": 16, "max": 65535, "unit": "minutes"    }, "name": "Running time from MIL ON"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "06"}, "freq": 1, "filter": { "from": 2010 }, "dbgfilter": { "years": [2013, 2015, 2018, 2019, 2023, 2024], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "06"}, "freq": 1, "filter": { "from": 2010 }, "dbgfilter": { "to": 2010, "years": [2013, 2015, 2018, 2019, 2023, 2024], "from": 2026 },
   "signals": [
     {"id": "COROLLA_MIL",                            "path": "DTCs", "fmt": {           "len": 1,  "max": 1,     "unit": "offon"      }, "name": "MIL",                            "suggestedMetric": "checkEngineLightOn"},
     {"id": "COROLLA_NUMBER_OF_EMISSION_DTC",         "path": "DTCs", "fmt": {"bix": 1,  "len": 7,  "max": 127,   "unit": "scalar"     }, "name": "Number of emission DTC"},
@@ -1475,11 +1475,11 @@
     {"id": "COROLLA_ALT_VOL_ACTIVE_TEST", "path": "Engine",  "fmt": {"bix": 48, "len": 16, "max": 79.998,              "mul": 5,  "div": 4096,               "unit": "volts"   }, "name": "Alt voltage - active test"},
     {"id": "COROLLA_ALTERNATOR_OUTPUT",   "path": "Engine",  "fmt": {"bix": 64, "len": 16, "max": 399.9,               "mul": 25, "div": 4096,               "unit": "percent" }, "name": "Alternator output duty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "44"}, "freq": 1, "filter": { "to": 2010 }, "dbgfilter": { "to": 2008 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "44"}, "freq": 1, "filter": { "to": 2010 }, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "COROLLA_VARIABLE_VLV_TIM_AIM_1_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Variable valve timing aim angle 1, raw count"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "44"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "years": [2013, 2015, 2018, 2019, 2023, 2024], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "44"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2013, 2015, 2018, 2019, 2023, 2024], "from": 2026 },
   "signals": [
     {"id": "COROLLA_VARIABLE_VLV_TIM_AIM_1", "path": "Engine", "fmt": {           "len": 16, "max": 399, "mul": 1333,         "div": 218450, "unit": "percent" }, "name": "Variable valve timing aim angle 1"},
     {"id": "COROLLA_VARIABLE_VLV_TIM_OIL_1", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 399, "mul": 0.0061020829,                "unit": "percent" }, "name": "Variable valve timing oil control valve duty 1"},
