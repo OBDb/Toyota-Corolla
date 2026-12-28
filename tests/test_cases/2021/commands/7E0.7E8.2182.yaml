@@ -54,3 +54,9 @@ test_cases:
   response: |-
     7E8100861825E608308
     7E82107CB0000000000
+- expected_values:
+    COROLLA_ATF_PAN_T: 78.125
+    COROLLA_ATF_TQC_T: 89.27344
+  response: |-
+    7E81008618276208146
+    7E82107D40000000000
