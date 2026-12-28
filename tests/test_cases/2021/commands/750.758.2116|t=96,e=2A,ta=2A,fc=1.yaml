@@ -17,10 +17,10 @@ test_cases:
 - expected_values:
     COROLLA_TIRE_T_FL: -1
     COROLLA_TIRE_T_FR: -2
-    COROLLA_TIRE_T_RL: -2
+    COROLLA_TIRE_T_RL: -3
     COROLLA_TIRE_T_RR: -3
   response: |-
-    7582A10076116272626
+    7582A10076116272625
     7582A21250000000000
 - expected_values:
     COROLLA_TIRE_T_FL: 25
