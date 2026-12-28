@@ -1,8 +1,8 @@
 command_id: 7C0.7C8.221022|fc=1
 test_cases:
 - expected_values:
-    COROLLA_FLV: 7.5
-  response: 7C80562102202EE
+    COROLLA_FLV: 5.9
+  response: 7C805621022024E
 - expected_values:
     COROLLA_FLV: 20.47
   response: 7C80562102207FF

@@ -10,5 +10,8 @@ test_cases:
     COROLLA_ODO: 81414
   response: 7E8056128013E06
 - expected_values:
+    COROLLA_ODO: 161944
+  response: '7E8056128027898'
+- expected_values:
     COROLLA_ODO: 198214
   response: '7E8056128030646'
