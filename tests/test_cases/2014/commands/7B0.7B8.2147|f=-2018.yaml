@@ -51,6 +51,6 @@ test_cases:
 - expected_values:
     COROLLA_LAT_G: -0.02
     COROLLA_LNG_G: 0
-    COROLLA_STEER_ANGLE: -12.2
+    COROLLA_STEER_ANGLE: -17
     COROLLA_YAW_RATE: -3
-  response: 7B8076147FF007D7F86
+  response: 7B8076147FF007D7F56
