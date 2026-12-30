@@ -7,6 +7,12 @@ test_cases:
     COROLLA_TIRE_T_RR: 19
   response: "758 2A 10 07 61 16 3C 3B 3A \n758 2A 21 3B 00 00 00 00 00 "
 - expected_values:
+    COROLLA_TIRE_T_FL: 21
+    COROLLA_TIRE_T_FR: 21
+    COROLLA_TIRE_T_RL: 23
+    COROLLA_TIRE_T_RR: 22
+  response: "758 2A 10 07 61 16 3D 3D 3F \n758 2A 21 3E 00 00 00 00 00 "
+- expected_values:
     COROLLA_TIRE_T_FL: null
     COROLLA_TIRE_T_FR: null
     COROLLA_TIRE_T_RL: null
