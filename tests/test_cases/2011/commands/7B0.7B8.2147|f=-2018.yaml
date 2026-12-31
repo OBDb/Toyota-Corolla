@@ -32,10 +32,10 @@ test_cases:
   response: 7B807614710FAA18C8E
 - expected_values:
     COROLLA_LAT_G: -0.32
-    COROLLA_LNG_G: 0.08
-    COROLLA_STEER_ANGLE: -325.8
-    COROLLA_YAW_RATE: -35
-  response: 7B8076147F0045D7346
+    COROLLA_LNG_G: 0.02
+    COROLLA_STEER_ANGLE: -430.1
+    COROLLA_YAW_RATE: -38
+  response: 7B8076147F0015A6F33
 - expected_values:
     COROLLA_LAT_G: -0.08
     COROLLA_LNG_G: 0.02
